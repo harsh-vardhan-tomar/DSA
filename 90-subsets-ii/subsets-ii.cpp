@@ -20,15 +20,17 @@ public:
             sort(ans[i].begin(),ans[i].end());
         }
         sort(ans.begin(),ans.end());
-        for(int i=0;i<ans.size()-1;){
-            if(ans[i]==ans[i+1]){
-                ans.erase(ans.begin()+i);
-            }
-            else{
-                i++;
+        
+        vector<vector<int>> finalAns;
+        for(int i=0;i<ans.size()-1;i++){
+            if(ans[i]!=ans[i+1]){
+                finalAns.push_back(ans[i]);
             }
         }
-        return ans;
+        for(int i=ans.size()-1;i<ans.size();i++){
+            finalAns.push_back(ans[i]);
+        }
+        return finalAns;
         
     }
 };
