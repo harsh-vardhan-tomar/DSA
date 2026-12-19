@@ -1,6 +1,6 @@
 class Solution {
     void subSet(vector<int> &arr, vector<vector<int>> &ans, vector<int> &temp, int index, int target){
-        if(index==arr.size() && target==0){
+        if(target==0){
             ans.push_back(temp);
             return;
         }
