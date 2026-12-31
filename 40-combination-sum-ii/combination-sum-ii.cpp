@@ -11,7 +11,7 @@ class Solution {
         }
 
     
-        for(int i=index;i<arr.size();i++){
+        for(int i=index;i<arr.size();i++){          // LOGIC FROM AI
             if(i>index && arr[i]==arr[i-1]){
                 continue;
             }
